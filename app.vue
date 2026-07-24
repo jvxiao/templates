@@ -13,6 +13,18 @@
 <script setup lang="ts">
 const { data } = await useFetch('/api/templates')
 const templates = computed(() => data.value?.templates ?? [])
+
+const categoryOptions = computed(() => data.value?.categories?.filter(c => c !== 'All') ?? [])
+
+useSeoMeta({
+  title: () => `Template Gallery — ${templates.value.length} Free HTML, Bootstrap & CSS Templates`,
+  description: () => `Browse ${templates.value.length} free HTML, Bootstrap and CSS website templates across ${categoryOptions.value.length} categories — portfolio, business, admin dashboards, restaurant, photography, and more. Live previews included.`,
+  ogTitle: () => `Template Gallery — ${templates.value.length} Free HTML, Bootstrap & CSS Templates`,
+  ogDescription: () => `Browse ${templates.value.length} free HTML, Bootstrap and CSS website templates across ${categoryOptions.value.length} categories with live previews.`,
+  ogUrl: () => 'https://templates.jvxiao.cn',
+  twitterTitle: () => `Template Gallery — ${templates.value.length} Free HTML, Bootstrap & CSS Templates`,
+  twitterDescription: () => `Browse ${templates.value.length} free HTML, Bootstrap and CSS website templates across ${categoryOptions.value.length} categories with live previews.`,
+})
 </script>
 
 <style scoped>
