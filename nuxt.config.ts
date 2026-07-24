@@ -45,6 +45,10 @@ export default defineNuxtConfig({
     },
   },
 
+  nitro: {
+    preset: 'vercel-static',
+  },
+
   schemaOrg: {
     identity: {
       type: 'Organization',
