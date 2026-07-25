@@ -3,7 +3,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
 
   site: {
-    url: 'https://templates.jvxiao.cn',
+    url: 'https://gallery.jvxiao.cn',
     name: 'Template Gallery',
     description: 'Browse 169 free HTML, Bootstrap and CSS website templates across 16 categories — portfolio, business, admin dashboards, restaurant, photography, and more. Live previews included.',
   },
@@ -28,7 +28,7 @@ export default defineNuxtConfig({
         { property: 'og:title', content: 'Template Gallery — 169 Free HTML, Bootstrap & CSS Templates' },
         { property: 'og:description', content: 'Browse 169 free HTML, Bootstrap and CSS website templates across 16 categories with live previews.' },
         { property: 'og:type', content: 'website' },
-        { property: 'og:url', content: 'https://templates.jvxiao.cn' },
+        { property: 'og:url', content: 'https://gallery.jvxiao.cn' },
         { property: 'og:site_name', content: 'Template Gallery' },
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:title', content: 'Template Gallery — 169 Free HTML, Bootstrap & CSS Templates' },
@@ -39,7 +39,7 @@ export default defineNuxtConfig({
           rel: 'stylesheet',
           href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap',
         },
-        { rel: 'canonical', href: 'https://templates.jvxiao.cn' },
+        { rel: 'canonical', href: 'https://gallery.jvxiao.cn' },
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
       ],
     },
@@ -53,7 +53,7 @@ export default defineNuxtConfig({
     identity: {
       type: 'Organization',
       name: 'Template Gallery',
-      url: 'https://templates.jvxiao.cn',
+      url: 'https://gallery.jvxiao.cn',
     },
   },
 })

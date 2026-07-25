@@ -21,7 +21,7 @@ useSeoMeta({
   description: () => `Browse ${templates.value.length} free HTML, Bootstrap and CSS website templates across ${categoryOptions.value.length} categories — portfolio, business, admin dashboards, restaurant, photography, and more. Live previews included.`,
   ogTitle: () => `Template Gallery — ${templates.value.length} Free HTML, Bootstrap & CSS Templates`,
   ogDescription: () => `Browse ${templates.value.length} free HTML, Bootstrap and CSS website templates across ${categoryOptions.value.length} categories with live previews.`,
-  ogUrl: () => 'https://templates.jvxiao.cn',
+  ogUrl: () => 'https://gallery.jvxiao.cn',
   twitterTitle: () => `Template Gallery — ${templates.value.length} Free HTML, Bootstrap & CSS Templates`,
   twitterDescription: () => `Browse ${templates.value.length} free HTML, Bootstrap and CSS website templates across ${categoryOptions.value.length} categories with live previews.`,
 })

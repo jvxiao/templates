@@ -2,5 +2,5 @@
 User-agent: *
 Disallow: 
 
-Sitemap: https://templates.jvxiao.cn/sitemap.xml
+Sitemap: https://gallery.jvxiao.cn/sitemap.xml
 # END nuxt-robots
