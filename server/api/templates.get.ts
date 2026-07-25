@@ -41,7 +41,7 @@ export default defineEventHandler((): {
     const id = match ? match[1] : ''
     const name = match ? match[2] : fullName
 
-    const screenshotPath = resolve(SCREENSHOTS_DIR, `${fullName}.png`)
+    const screenshotPath = resolve(SCREENSHOTS_DIR, `${fullName}.webp`)
     const hasScreenshot = existsSync(screenshotPath)
 
     templates.push({

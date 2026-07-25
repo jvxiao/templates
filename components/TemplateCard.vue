@@ -52,7 +52,7 @@ const props = defineProps<{ template: Template }>()
 defineEmits(['click'])
 
 const screenshotUrl = computed(
-  () => `/screenshots/${encodeURIComponent(props.template.fullName)}.png`
+  () => `/screenshots/${encodeURIComponent(props.template.fullName)}.webp`
 )
 </script>
 

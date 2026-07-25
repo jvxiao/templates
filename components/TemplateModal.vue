@@ -49,7 +49,7 @@ const props = defineProps<{ template: Template }>()
 defineEmits(['close'])
 
 const screenshotUrl = computed(
-  () => `/screenshots/${encodeURIComponent(props.template.fullName)}.png`
+  () => `/screenshots/${encodeURIComponent(props.template.fullName)}.webp`
 )
 
 function onKeydown(e: KeyboardEvent) {
