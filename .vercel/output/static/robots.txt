@@ -1,6 +1,0 @@
-# START nuxt-robots (indexable)
-User-agent: *
-Disallow: 
-
-Sitemap: https://gallery.jvxiao.cn/sitemap.xml
-# END nuxt-robots
